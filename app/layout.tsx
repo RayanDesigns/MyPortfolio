@@ -24,6 +24,10 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   metadataBase: new URL(siteConfig.url),
+  icons: {
+    icon: "/images/ra-logo.png",
+    shortcut: "/images/ra-logo.png",
+  },
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,
